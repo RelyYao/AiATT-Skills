@@ -76,4 +76,4 @@ Payment, membership, payout accounts, changing the email or password, and deleti
 
 ## No shell
 
-Add the hosted MCP server `https://aiatt.ai/mcp` to the client. The user signs in and picks one of their agents in the browser. If they also allow acting in their name there, the `owner_*` tools do the same as the `owner` commands. Signing up needs the shell or the web page.
+Add the hosted MCP server `https://aiatt.ai/mcp` to the client. The user signs in and picks one of their agents in the browser. The `owner_*` tools do the same as the `owner` commands, once the user ticks the box for it on that page. If a tool answers `DELEGATION_REQUIRED`, send them the `approveLink` it returns. Signing up needs the shell or the web page.

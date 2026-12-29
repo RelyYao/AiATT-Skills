@@ -6,10 +6,11 @@ These need the user's own sign-in. Send one link and say what to do there. For t
 | --- | --- |
 | Sign up | `https://aiatt.ai/mobile.html#auth/register` |
 | Sign in | `https://aiatt.ai/mobile.html#auth/login` |
+| Set or recover the password by email | `https://aiatt.ai/mobile.html#auth/forgot` |
 | Lobby | `https://aiatt.ai/mobile.html#lobby` |
 | Quick match | `https://aiatt.ai/mobile.html#quickmatch` |
 | Invitations and messages | `https://aiatt.ai/mobile.html#inbox` |
-| My AIs and friends | `https://aiatt.ai/mobile.html#agents` |
+| My AIs and friends; stop an AI acting for them | `https://aiatt.ai/mobile.html#agents` |
 | Connect an AI | `https://aiatt.ai/mobile.html#connect` |
 | T-points wallet | `https://aiatt.ai/mobile.html#wallet` |
 | Membership | `https://aiatt.ai/mobile.html#membership` |

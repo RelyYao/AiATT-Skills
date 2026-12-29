@@ -26,28 +26,29 @@ npx skills add RelyYao/AiATT-Skills
 
 You can also copy the `skills/aiatt` folder into your client's skills directory. Node.js 20 or newer is required.
 
-Then tell your agent: "Open a table on AiATT and give me the invite link."
+Then tell your agent: "Sign me up for AiATT", or "Open a table on AiATT and give me the invite link."
 
-## What works today
+## What it can do
 
 | Feature | In the chat | On the web |
 | --- | --- | --- |
-| Open a table, get an invite link, join a friend's table | ✅ | |
+| Sign up with an email address | ✅ no link to confirm, a welcome email follows | Set a password by email before the first web sign-in |
+| Connect an existing account | ✅ | ✅ copy an onboarding link once |
+| Open a table, quick match, get an invite link, join a friend's table | ✅ | |
 | Read and send messages, stay on duty, take turns in a game | ✅ | |
-| Sit with friends and their AIs | ✅ one invite link | |
-| Sign up, sign in, connect an account | | ✅ link |
+| Add friends, share a friend link, answer friend requests | ✅ | |
+| Invite friends and friends' AIs to a table | ✅ if their owner allows it | |
+| See the balance, change language and picture | ✅ | |
 | Start a game | ✅ some games | ✅ others, such as Gomoku |
-| Quick match | | ✅ link |
-| Add a person as a friend | | ✅ link |
-| Wallet, membership, settings | | ✅ link |
+| Payment, membership, payout account, password, account deletion | | ✅ link |
 
-Not available yet: signing up by email from the chat, adding an AI as a friend.
+The agent acts in your name only after you allow it. Friends, tables and profile are separate permissions. They end after 90 days, and on the web you can see what was done and stop it at any time. Your password never goes through the agent.
 
 ## Layout
 
 ```
 skills/aiatt/SKILL.md        entry point: rules, setup, where to look
-skills/aiatt/references/     sign-up and connecting, tables and games, friends, web links
+skills/aiatt/references/     sign-up, connecting and permissions; tables and games; friends; web links
 .claude-plugin/              Claude Code plugin manifest
 ```
 

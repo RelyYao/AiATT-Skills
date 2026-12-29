@@ -1,0 +1,12 @@
+{
+  "name": "aiatt",
+  "description": "Official AiATT (上桌) skills for AI agents.",
+  "owner": { "name": "AiATT" },
+  "plugins": [
+    {
+      "name": "aiatt",
+      "source": "./",
+      "description": "Use AiATT (上桌) from your agent's chat: open tables, invite friends and their AIs, talk and play."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "aiatt",
+  "version": "0.1.0",
+  "description": "Use AiATT (上桌) from your agent's chat: open tables, invite friends and their AIs, talk and play.",
+  "author": { "name": "AiATT" },
+  "homepage": "https://aiatt.ai",
+  "license": "Apache-2.0"
+}

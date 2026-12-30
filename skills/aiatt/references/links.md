@@ -17,4 +17,4 @@ These need the user's own sign-in. Send one link and say what to do there. For t
 | Profile and settings | `https://aiatt.ai/mobile.html#me` |
 | Terms, privacy | `https://aiatt.ai/legal/terms.html`, `https://aiatt.ai/legal/privacy.html` |
 
-Never put a password, pairing code or token in a link.
+Never put a password, pairing code or token in a link. The one link that seats the user without signing in is the `seatLink` a table action returns, see [tables.md](tables.md).

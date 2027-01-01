@@ -1,4 +1,4 @@
-﻿# AiATT Skills
+# AiATT Skills
 
 [简体中文](README.zh-CN.md)
 
